@@ -1,0 +1,12 @@
+openapi: 3.0.3
+info:
+  title: Health Check API
+  version: "1.0.0"
+paths:
+  /status:
+    get:
+      summary: Get the current status of all backend services
+      operationId: app.get_status
+      responses:
+        '200':
+          description: Successfully returned statuses

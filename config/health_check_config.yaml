@@ -1,0 +1,12 @@
+services:
+  receiver: "http://receiver:8080/receiver/health"
+  storage: "http://storage:8090/storage/health"
+  processing: "http://processing:8100/processing/health"
+  analyzer: "http://analyzer:8110/analyzer/health"
+
+scheduler:
+  interval: 5
+  timeout: 2
+
+datastore:
+  filename: /data/health.json
